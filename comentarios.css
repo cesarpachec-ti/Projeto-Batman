@@ -1,0 +1,137 @@
+/* ============================================================
+   comentários.css — herda styles.css e estiliza só esta página
+   ============================================================ */
+
+#comentarios {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: aliceblue;
+  font-family: 'Kdam Thmor Pro', sans-serif;
+}
+
+/* Título principal */
+#comentarios h1 {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 40px;
+  color: #D21617;
+  text-shadow: 0 0 12px rgba(210, 22, 23, .6);
+}
+
+/* Blocos principais */
+#comentar,
+#lista-comentarios {
+  background-color: #101010;
+  border-radius: 8px;
+  padding: 25px;
+  margin: 0 auto 40px auto;
+  max-width: 800px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, .5);
+  border: 1px solid #222;
+}
+
+/* Subtítulos */
+#comentar h2,
+#lista-comentarios h2 {
+  text-align: center;
+  color: #D21617;
+  font-size: 26px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px rgba(210, 22, 23, .5);
+}
+
+/* Formulário */
+#comentar form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#comentar label {
+  font-size: 16px;
+  color: #e2e2e2;
+}
+
+#comentar input,
+#comentar textarea {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+#comentar input:focus,
+#comentar textarea:focus {
+  border-color: #D21617;
+  box-shadow: 0 0 10px rgba(210, 22, 23, 0.5);
+  outline: none;
+}
+
+/* Botão */
+#comentar button {
+  background-color: #D21617;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Kdam Thmor Pro', sans-serif;
+}
+
+#comentar button:hover {
+  background-color: #ff1f1f;
+  box-shadow: 0 0 10px #D21617;
+}
+
+/* Cada comentário */
+.comentario-item {
+  background-color: #1a1a1a;
+  padding: 18px;
+  border-radius: 6px;
+  margin-bottom: 25px;
+  border-left: 4px solid #D21617;
+  box-shadow: 0 0 8px rgba(0, 0, 0, .4);
+}
+
+.comentario-item h3 {
+  margin-bottom: 8px;
+  color: #ff4b4b;
+  font-size: 20px;
+}
+
+.comentario-item p {
+  color: #ddd;
+  font-size: 16px;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+/* Data do comentário */
+.comentario-item .data {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+
+  #comentarios h1 {
+    font-size: 28px;
+  }
+
+  #comentar,
+  #lista-comentarios {
+    padding: 18px;
+  }
+
+  #comentar button {
+    font-size: 16px;
+  }
+
+}

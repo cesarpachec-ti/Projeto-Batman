@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comentários | Projeto Batman</title>
+
+  <!-- CSS Global -->
+  <link rel="stylesheet" href="./styles.css">
+  <!-- CSS específico da página (ainda vamos criar) -->
+  <link rel="stylesheet" href="./comentarios.css">
+</head>
+
+<body>
+  <header>
+      <img id="logo" src="./logo.jpg" />
+      <nav>
+          <ul>
+              <a href="./index.html"><li>Home</li></a>
+              <a href="./contato.html"><li>Contato</li></a>
+              <a href="./fotos.html"><li>Fotos</li></a>
+              <a href="./comentarios.html"><li>Comentários</li></a>
+          </ul>
+      </nav>
+  </header>
+
+  <main id="comentarios">
+      <h1>Comentários</h1>
+
+      <!-- Formulário de inclusão -->
+      <section id="comentar">
+          <h2>Deixe seu comentário</h2>
+          <form id="form-comentario" action="#" method="post">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" required>
+
+              <label for="comentario">Comentário</label>
+              <textarea id="comentario" name="comentario" rows="4" required></textarea>
+
+              <button type="submit">Enviar Comentário</button>
+          </form>
+      </section>
+
+      <!-- Lista de comentários -->
+      <section id="lista-comentarios">
+          <h2>Comentários Anteriores</h2>
+
+          <!-- Exemplo de comentário — depois você pode gerar via JS -->
+          <div class="comentario-item">
+              <h3>Cesar Luis</h3>
+              <p>Projeto Batman está ficando incrível! 🔥🦇</p>
+              <span class="data">14/11/2025</span>
+          </div>
+
+          <div class="comentario-item">
+              <h3>Maria Souza</h3>
+              <p>Adorei a página, muito bem feita!</p>
+              <span class="data">13/11/2025</span>
+          </div>
+
+      </section>
+  </main>
+
+  <footer>
+        <img style="object-fit: contain;" id="logo" src="./logo.jpg" />
+        <span>Todos os direitos reservados ®</span>
+        <span>Desenvolvido por: Cesar Luis Pacheco</span>
+  </footer>
+</body>
+</html>

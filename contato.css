@@ -1,0 +1,92 @@
+/* =============================== */
+/*  ESTILOS EXCLUSIVOS – PÁGINA DE CONTATO  */
+/* =============================== */
+
+#contato {
+    width: 100%;
+    min-height: 100vh;
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Kdam Thmor Pro', sans-serif;
+    padding: 40px 20px;
+}
+
+#contato h1 {
+    color: #D21617;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#contato p {
+    max-width: 600px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: #e0e0e0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+}
+
+form label {
+    margin-bottom: 8px;
+    color: aliceblue;
+    font-size: 16px;
+}
+
+form input,
+form textarea {
+    background-color: #1a1a1a;
+    border: 1px solid #444;
+    color: aliceblue;
+    padding: 12px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: 0.3s;
+    font-family: 'Kdam Thmor Pro', sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #D21617;
+    outline: none;
+    box-shadow: 0 0 8px #D21617;
+}
+
+form button {
+    background-color: #D21617;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Kdam Thmor Pro', sans-serif;
+}
+
+form button:hover {
+    background-color: #a51212;
+    box-shadow: 0 0 10px #D21617;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    #contato h1 {
+        font-size: 26px;
+    }
+
+    form {
+        width: 90%;
+    }
+}
